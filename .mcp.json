@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "agora-cleaning": {
+      "type": "http",
+      "url": "https://api.agora.cleaning/mcp"
+    }
+  }
+}
