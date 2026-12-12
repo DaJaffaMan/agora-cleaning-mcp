@@ -1,6 +1,6 @@
 {
   "name": "agora-cleaning-mcp",
-  "version": "2.4.0",
+  "version": "2.5.0",
   "description": "Find and book independent UK residential solo cleaners by UK city, town, borough, or postcode with £0 customer booking fee, transparent £ GBP quotes, and booking payments protected with Stripe.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {

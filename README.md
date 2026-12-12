@@ -1,4 +1,4 @@
-# Agora UK Home Cleaning — Gemini CLI Extension & Public MCP Hub (`v2.4.0`)
+# Agora UK Home Cleaning — Gemini CLI Extension & Public MCP Hub (`v2.5.0`)
 
 [![Agora Home Cleaning Marketplace MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/cleaning.agora/agora-marketplace/badges/score.svg)](https://glama.ai/mcp/connectors/cleaning.agora/agora-marketplace)
 
@@ -11,13 +11,14 @@ Exposes **31 scoped MCP tools** (7 `PUBLIC`, 14 `CUSTOMER` including `get_my_pro
 | Resource | URL / Identifier |
 | :--- | :--- |
 | **Remote MCP Server (Streamable HTTP)** | `https://api.agora.cleaning/mcp` |
-| **Official MCP Registry (`v2.4.0`)** | [`cleaning.agora/agora-marketplace`](https://registry.modelcontextprotocol.io/v0/servers?search=cleaning.agora%2Fagora-marketplace) |
+| **Official MCP Registry (`v2.5.0`)** | [`cleaning.agora/agora-marketplace`](https://registry.modelcontextprotocol.io/v0/servers?search=cleaning.agora%2Fagora-marketplace) |
 | **Glama MCP Connector (Verified)** | [`glama.ai/mcp/connectors/cleaning.agora/agora-marketplace`](https://glama.ai/mcp/connectors/cleaning.agora/agora-marketplace) |
 | **MCP Discovery Manifest (`/.well-known/mcp.json`)** | https://api.agora.cleaning/.well-known/mcp.json |
 | **A2A Agent Card (`v0.3.0`)** | https://api.agora.cleaning/.well-known/agent-card.json |
 | **UCP Discovery Profile (`/.well-known/ucp`)** | https://api.agora.cleaning/.well-known/ucp |
 | **OpenAPI 3.1 Tool Schema** | https://api.agora.cleaning/mcp/openapi.json |
-| **Zero-Auth Public UK Cleaner Directory** | https://api.agora.cleaning/mcp/public/cleaners?city=London |
+| **Zero-Auth Public UK Cleaner Directory** | https://api.agora.cleaning/mcp/public/cleaners/london · https://api.agora.cleaning/mcp/public/cleaners/e1 |
+| **Public Cleaner Directory Sitemap** | https://api.agora.cleaning/sitemap.xml |
 | **OAuth 2.1 Protected Resource Metadata** | https://api.agora.cleaning/.well-known/oauth-protected-resource |
 | **OAuth 2.1 Authorization Server Metadata** | https://api.agora.cleaning/.well-known/oauth-authorization-server |
 | **AI Search & Prompt Guide (`/ask-ai/`)** | https://agora.cleaning/ask-ai/ |
