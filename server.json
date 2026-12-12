@@ -1,0 +1,87 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "cleaning.agora/agora-marketplace",
+  "title": "Agora Home Cleaning Marketplace",
+  "description": "Find independent UK solo cleaners: quotes, £0 customer booking fee, protected with Stripe.",
+  "version": "2.3.0",
+  "websiteUrl": "https://agora.cleaning/",
+  "icons": [
+    {
+      "src": "https://agora.cleaning/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://agora.cleaning/logo-monogram.webp",
+      "mimeType": "image/webp",
+      "sizes": [
+        "128x128"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.agora.cleaning/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "cleaning.agora": {
+        "country": "GB",
+        "currency": "GBP",
+        "category": "home-services",
+        "authenticationMethods": [
+          "anonymous_public",
+          "oauth2_pkce_s256",
+          "personal_access_token"
+        ],
+        "publicTools": [
+          "search_available_cleaners",
+          "get_cleaner_public_profile",
+          "estimate_cleaning_quote",
+          "create_bookable_checkout_link",
+          "estimate_property_blueprint",
+          "list_service_catalog",
+          "estimate_cleaner_earnings"
+        ],
+        "discoveryManifestUrl": "https://api.agora.cleaning/.well-known/mcp.json",
+        "publicDirectoryUrl": "https://api.agora.cleaning/mcp/public/cleaners",
+        "askAiGuideUrl": "https://agora.cleaning/ask-ai/",
+        "openapiUrl": "https://api.agora.cleaning/mcp/openapi.json",
+        "oauthAuthorizationServerUrl": "https://api.agora.cleaning/.well-known/oauth-authorization-server",
+        "oauthProtectedResourceUrl": "https://api.agora.cleaning/.well-known/oauth-protected-resource",
+        "llmsTxtUrl": "https://agora.cleaning/llms.txt",
+        "llmsFullTxtUrl": "https://agora.cleaning/llms-full.txt",
+        "comparisonUrl": "https://agora.cleaning/compare/",
+        "pressKitUrl": "https://agora.cleaning/press/",
+        "legalInfoUrl": "https://agora.cleaning/legal/terms/",
+        "privacyPolicyUrl": "https://agora.cleaning/legal/privacy/",
+        "supportEmail": "support@agora.cleaning",
+        "pricingSummary": "£0 customer booking fee; £0 lead fees; flat 10% Agora commission + 1.5% + 20p Stripe processing; protected with Stripe (48h/72h Spotless Guarantee up to 100% of what you paid for your clean).",
+        "uiApps": true,
+        "uiResources": [
+          "ui://agora/cleaner-search-cards",
+          "ui://agora/cleaner-profile-card",
+          "ui://agora/checkout-quote-card",
+          "ui://agora/property-blueprint-card",
+          "ui://agora/service-catalog-card",
+          "ui://agora/cleaner-earnings-card"
+        ],
+        "resources": [
+          "agora://catalog/services-and-addons",
+          "agora://policies/guarantee-and-escrow",
+          "agora://coverage/uk-areas",
+          "agora://pricing/cleaner-commission"
+        ],
+        "prompts": {
+          "public": 3,
+          "customer": 1,
+          "cleaner": 1
+        }
+      }
+    }
+  }
+}
