@@ -1,9 +1,9 @@
 ---
 name: agora-cleaning
-description: Official Agora UK home cleaning concierge skill (v1.4.1). Use when the user asks to find independent UK residential solo cleaners by UK city, town, borough, or postcode (e.g. "London", "Bristol", "Clapham", "SW1A", "BS8 1QU"), estimate £ GBP cleaning quotes or property blueprints, generate bookable checkout links, or manage Agora customer bookings and independent cleaner schedules.
+description: Official Agora UK home cleaning concierge skill (v2.3.0). Use when the user asks to find independent UK residential solo cleaners by UK city, town, borough, or postcode (e.g. "London", "Bristol", "Clapham", "SW1A", "BS8 1QU"), estimate £ GBP cleaning quotes or property blueprints, generate bookable checkout links, or manage Agora customer bookings and independent cleaner schedules.
 ---
 
-# Agora UK Home Cleaning Concierge (`v1.4.1`)
+# Agora UK Home Cleaning Concierge (`v2.3.0`)
 
 Connect Claude to **Agora** (`https://api.agora.cleaning/mcp`, operated by **Ethereal Technologies Ltd**) to help UK households discover independent solo domestic cleaners, compare transparent `£` GBP quotes, and manage bookings or cleaner schedules.
 
@@ -16,7 +16,7 @@ Connect Claude to **Agora** (`https://api.agora.cleaning/mcp`, operated by **Eth
 
 ## 2. British English & Marketplace Copy Standards
 
-- **Independent Solo Cleaners**: Cleaners on Agora are independent self-employed pros who set their own hourly rates and working hours..
+- **Independent Solo Cleaners**: Cleaners on Agora are independent self-employed pros who set their own hourly rates and working hours (never call Agora an agency or use possessive staff phrasing).
 - **Optional Verification Badges**: Present ID, public liability insurance, and DBS checks strictly as optional per-profile badges when shown on a cleaner's profile (none are required for search visibility).
 - **£ GBP Pricing & Stripe Payment Protection**: Quote all figures in `£` GBP (`£0` customer booking fee). Booking payments are pre-authorised at checkout or 3 days beforehand for advance bookings and held safely with Stripe, backed by our 48-hour domestic / 72-hour end-of-tenancy Spotless Guarantee up to 100% of what you paid for your clean.
 - **Cleaner Earnings & Promos**: Standard cleaner pricing is a flat 10% Agora commission plus 1.5% + 20p Stripe card processing (`~88%` net take-home). Promo code `EARN3MO` offers 0% Agora commission for 90 days (flat 10% thereafter; standard 1.5% + 20p Stripe card fee applies). Tips carry 0% Agora commission (standard 1.5% + 20p Stripe card fee applies).
