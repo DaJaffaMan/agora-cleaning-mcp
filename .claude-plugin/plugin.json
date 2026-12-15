@@ -1,7 +1,7 @@
 {
   "name": "agora-cleaning",
   "displayName": "Agora UK Home Cleaning",
-  "version": "2.6.0",
+  "version": "2.7.0",
   "description": "Find and book independent UK residential solo cleaners by UK city, town, borough, or postcode (e.g. London, Bristol, SW1A). Compare transparent £ GBP rates and optional ID/insurance/DBS badges (£0 customer booking fee), get instant quotes, generate Stripe-protected checkout links, and manage bookings or cleaner schedules.",
   "author": {
     "name": "Ethereal Technologies Ltd",
