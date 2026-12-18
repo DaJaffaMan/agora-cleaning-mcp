@@ -3,7 +3,7 @@
   "name": "cleaning.agora/agora-marketplace",
   "title": "Agora Home Cleaning Marketplace",
   "description": "Find independent UK solo cleaners: quotes, £0 customer booking fee, protected with Stripe.",
-  "version": "2.7.1",
+  "version": "2.7.2",
   "websiteUrl": "https://agora.cleaning/",
   "repository": {
     "url": "https://github.com/DaJaffaMan/agora-cleaning-mcp",
@@ -66,7 +66,7 @@
         "legalInfoUrl": "https://agora.cleaning/legal/terms/",
         "privacyPolicyUrl": "https://agora.cleaning/legal/privacy/",
         "supportEmail": "support@agora.cleaning",
-        "pricingSummary": "£0 customer booking fee; £0 lead fees; flat 10% Agora commission + 1.5% + 20p Stripe processing; protected with Stripe (48h/72h Spotless Guarantee up to 100% of what you paid for your clean).",
+        "pricingSummary": "£0 customer booking fee; £0 lead fees; flat 10% Agora commission + 1.5% + 20p Stripe processing; protected with Stripe (48h/72h Spotless Guarantee up to 100% of what you paid for your clean when the cleaner opts into the Spotless Pledge).",
         "uiApps": true,
         "uiResources": [
           "ui://agora/cleaner-search-cards",
