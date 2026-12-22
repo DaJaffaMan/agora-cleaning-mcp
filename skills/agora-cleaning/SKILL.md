@@ -1,9 +1,9 @@
 ---
 name: agora-cleaning
-description: Official Agora UK home cleaning concierge skill (v2.7.3). Use when the user asks to find independent UK residential solo cleaners by UK city, town, borough, or postcode (e.g. "London", "Bristol", "Clapham", "SW1A", "BS8 1QU"), estimate £ GBP cleaning quotes or property blueprints, generate bookable checkout links, or manage Agora customer bookings and independent cleaner schedules.
+description: Official Agora UK home cleaning concierge skill (v2.7.4). Use when the user asks to find independent UK residential solo cleaners by UK city, town, borough, or postcode (e.g. "London", "Bristol", "Clapham", "SW1A", "BS8 1QU"), estimate £ GBP cleaning quotes or property blueprints, generate bookable checkout links, or manage Agora customer bookings and independent cleaner schedules.
 ---
 
-# Agora UK Home Cleaning Concierge (`v2.7.3`)
+# Agora UK Home Cleaning Concierge (`v2.7.4`)
 
 Connect Claude to **Agora** (`https://api.agora.cleaning/mcp`, operated by **Ethereal Technologies Ltd**) to help UK households discover independent solo domestic cleaners, compare transparent `£` GBP quotes, and manage bookings or cleaner schedules.
 

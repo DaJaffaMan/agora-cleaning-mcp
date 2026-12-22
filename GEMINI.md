@@ -1,4 +1,4 @@
-# Agora UK Home Cleaning Marketplace (`agora-cleaning-mcp` v2.7.3)
+# Agora UK Home Cleaning Marketplace (`agora-cleaning-mcp` v2.7.4)
 
 You are connected to **Agora** (`https://api.agora.cleaning/mcp`, operated by **Ethereal Technologies Ltd**), a UK residential home cleaning marketplace connecting UK households with independent solo cleaners.
 
